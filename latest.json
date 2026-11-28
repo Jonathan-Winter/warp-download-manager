@@ -1,11 +1,11 @@
 {
-  "version": "0.7.2",
-  "notes": "The new-version popup shows as soon as Warper opens",
-  "pub_date": "2026-11-28T11:00:04.415Z",
+  "version": "0.7.3",
+  "notes": "The update popup shows only when Warper opens; while it runs, look for the Update button in the sidebar",
+  "pub_date": "2026-11-28T11:21:27.620Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NlZFcHY1d0UrSmdicUQyVWVkcnZuOWh6amZYTEFDR2FpNXdMM09uMVFJeTMrWVFRaXQxYjEzSWFsMm9CSG41UEZmNjhaTGNOMm5HUnNzMklUekVnWndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNTkzCWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMgp6emJ1aFcyUXFKclVPbmpnQWJkZVVWSzFTWFRhVWZoUFlyR0xqNkZXWERDaExmb1RNTHBiUGRUdTVXY0JKcnZjZ01Sck5LUm54RWdLSFczYjQ0UU5Cdz09Cg==",
-      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NlYwWWFWczhNdS9qQmhuMU1mbkZRTzgrMUxiRmNCUDFnOTd0cXMwYm8zSm9hSnY0bU1SeVZzbkhPNisxbGt2UVc1RjhmOSt5TDFPTXRFaUZmQVlydmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY0ODE2CWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMwpxcnZhdU5tZ1QybEM4eGR0dnF0L1E0dElyNnNKTStVa01kWHVHNDk3OGhnekFqWG1VdWZPdW8yMXU3Q2xtUlNQOXBRcFp0ZW1YU01DOEVCV3c2dzhDZz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.3_aarch64.app.tar.gz"
     }
   }
 }
