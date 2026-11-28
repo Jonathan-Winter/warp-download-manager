@@ -1,11 +1,11 @@
 {
-  "version": "0.7.1",
-  "notes": "Pick light or dark on the welcome screen",
-  "pub_date": "2026-11-28T10:41:16.694Z",
+  "version": "0.7.2",
+  "notes": "The new-version popup shows as soon as Warper opens",
+  "pub_date": "2026-11-28T11:00:04.415Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NmZKaUV2K1h2RG1UaUYzRFQyUkZFOGE3VVM4Wlk0UFcxSHRCNDNzdnAwUElIYWFOdk9qV1J2V3ZweG9obnRBUjZWZHFLbHphUERuSmFxc0lKQ1o3OVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYyNDQyCWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMQpITmZiV1VWNDlHdG5EK0RpR3hUQXBBYVlxcmhJVWtnRG1YSUtJUXV6bkpxSi9hTi9MYXJLTDFsOEI1bTVqUTNnSGlZNmxYaUZzRzBqNzNmMlJMSUZBdz09Cg==",
-      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NlZFcHY1d0UrSmdicUQyVWVkcnZuOWh6amZYTEFDR2FpNXdMM09uMVFJeTMrWVFRaXQxYjEzSWFsMm9CSG41UEZmNjhaTGNOMm5HUnNzMklUekVnWndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNTkzCWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMgp6emJ1aFcyUXFKclVPbmpnQWJkZVVWSzFTWFRhVWZoUFlyR0xqNkZXWERDaExmb1RNTHBiUGRUdTVXY0JKcnZjZ01Sck5LUm54RWdLSFczYjQ0UU5Cdz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.2_aarch64.app.tar.gz"
     }
   }
 }
