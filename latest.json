@@ -6,6 +6,10 @@
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NllLMVJDa0FqMk1SK2I3U2p1bUNGK1ZhdVh6VXVZVlVMWXRwNEdta0dzd2d6V2dZK3pKbTZGVWliSHAwMmEzb2JrVS9EQ1V3Nkg5RnZHaUovWm00T3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY1ODA4CWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjguMApQM0t0K2J4T1F2cmE5RnZxNlVmYURhVVFrajRzOUdwNk8wK2NsVnN1M0hGTlpGM0h1Tys2bWVzbWxHeXpLTlJzYWlWcWg2ZDRRcjZ5NEdOV1VEbjBEZz09Cg==",
       "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.8.0_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NmV3d1U2cmczRHdmelNzVmVmSm9xdTBtdHEvMitTRFZ4cE9RQk5ZdkJwTFRtR1BVdnNPZ2Zad0g2TFcweHNoZ0Rsc2dZK3VtZmUzMEk1cnZ3a0dPYXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODY3NDcyCWZpbGU6V2FycGVyXzAuOC4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjguMApvTm1tYXh5UEJFSmxUaWs3QUw4RjBhRkx0a2kyS2YzRHR0TFlITWRyRCs5MW1jMU1VN0g5ZE9QZnl6UFlVd1I4azNrSmhyS28wOVZmWHc0QUwvcFJBdz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.8.0_x64_en-US.msi"
     }
   }
 }
