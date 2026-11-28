@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Update Warper from inside the app",
-  "pub_date": "2026-11-28T10:24:52.631Z",
+  "version": "0.7.1",
+  "notes": "Pick light or dark on the welcome screen",
+  "pub_date": "2026-11-28T10:41:16.694Z",
   "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NmRBeHBuUkFmMEQydlE3TXBZSFpsUlQ3Q2hNZm9kL2FEbGlSbDZHNUVreGpVQzdPY0liNVBXUi9zd2w0Smp2OTRMQXBxMkZoeWpJUmYxMHkvOTlITEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYwNjA1CWZpbGU6V2FycGVyXzAuNy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjcuMApGcTJpaEc1ZVpuSzlPbXFXbDdYYXZDTXhYQS9jTDZ0aVpySEI1NmF3S3QxcHg5ZjFZMTFESXdkSElzVXJxOWQ2R0NyT2tldWdCaDZQNlVJT3hkWE1Ddz09Cg==",
-      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.0_x64_en-US.msi"
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NmZKaUV2K1h2RG1UaUYzRFQyUkZFOGE3VVM4Wlk0UFcxSHRCNDNzdnAwUElIYWFOdk9qV1J2V3ZweG9obnRBUjZWZHFLbHphUERuSmFxc0lKQ1o3OVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYyNDQyCWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMQpITmZiV1VWNDlHdG5EK0RpR3hUQXBBYVlxcmhJVWtnRG1YSUtJUXV6bkpxSi9hTi9MYXJLTDFsOEI1bTVqUTNnSGlZNmxYaUZzRzBqNzNmMlJMSUZBdz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.1_aarch64.app.tar.gz"
     }
   }
 }
