@@ -1,0 +1,11 @@
+{
+  "version": "0.7.0",
+  "notes": "Update Warper from inside the app",
+  "pub_date": "2026-11-28T10:24:52.631Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NmRBeHBuUkFmMEQydlE3TXBZSFpsUlQ3Q2hNZm9kL2FEbGlSbDZHNUVreGpVQzdPY0liNVBXUi9zd2w0Smp2OTRMQXBxMkZoeWpJUmYxMHkvOTlITEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYwNjA1CWZpbGU6V2FycGVyXzAuNy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjcuMApGcTJpaEc1ZVpuSzlPbXFXbDdYYXZDTXhYQS9jTDZ0aVpySEI1NmF3S3QxcHg5ZjFZMTFESXdkSElzVXJxOWQ2R0NyT2tldWdCaDZQNlVJT3hkWE1Ddz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.7.0_x64_en-US.msi"
+    }
+  }
+}
