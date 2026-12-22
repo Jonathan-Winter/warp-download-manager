@@ -1,11 +1,11 @@
 {
-  "version": "0.8.1",
-  "notes": "Uses much less GPU while the window is open",
-  "pub_date": "2026-11-28T15:18:04.038Z",
+  "version": "0.9.0",
+  "notes": "Offers only videos that will download (needs the new browser extension), and Command+Q keeps Warper running in the background if you chose that in Settings",
+  "pub_date": "2026-12-22T17:19:25.665Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NlhQZjBRTWZCRk83S25PZFp5dzZROTMyTHk3ZC95c2VwQUo0bU1HSkMyR3k3NHUyeEplV2M0RTU1ajJkNGUyMXRmTzF1enRhL09kMHowZldjd2NXdmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MDQ5CWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjguMQpVdjdsbHVGWTBxNDQrNGcxVW9FTFZXR05YWkJ6NjQzb0ZhOGxiY2p2cTZDUlZVZlhxbndFUE1BR3F4dVYwb2pqTG5pL0pNS09sUnJXZ3JaL0pFSS9EZz09Cg==",
-      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.8.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUZUF2OVRVaTV0NlQ5cHk2c0x4WFFlVWh3QkZ5bkRVUkVLaEEreThKTGhaWlVEbmhUY292aUMzRUZRYmJBTG9XdG03K3Q4aEVaK1Zud3E5Z1c3L3U5VHNwNEM3Y2ZSNEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU5NzE4CWZpbGU6V2FycGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMAp5VEdTYi9SbWdXMkdxOTNQMjlmMUUzbUp2SmtldWk0WEhaUTVibnRBR1ZBL2JvS3QzaHdBK3FzT0NLTnBFSTlqTVhsMGg0T25QRWRIcXZxOVk1dWhBZz09Cg==",
+      "url": "https://github.com/Jonathan-Winter/warp-download-manager/raw/main/Warper_0.9.0_aarch64.app.tar.gz"
     }
   }
 }
